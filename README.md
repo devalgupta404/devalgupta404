@@ -1,9 +1,15 @@
 ## About Me
 
-  - 💻 CS student who enjoys breaking and building low-level systems
-  - 🏆 **Smart India Hackathon 2025 Winner** - Developed a source code obfuscation tool to prevent reverse engineering
-  - 🛠️ Working with LLVM/MLIR, compiler toolchains, and binary analysis
-  - 🚀 Always looking to collaborate on compilers, security tools, and systems projects
+Compiler and systems developer working with LLVM, MLIR and OCaml.
+
+- Co-maintainer of [Moonshot](https://github.com/pointblank-club/moonshot), an MLIR backend for OCaml/OxCaml
+- Maintainer of [OAAS](https://github.com/pointblank-club/oaas), an LLVM-based code obfuscator
+- Compiler research intern at NTRO, building an obfuscating C/C++ compiler on LLVM and MLIR
+- Will be presenting my work at FOSDEM 2027 and FUN OCaml 2027
+- Presented my work at IICT 2026; honourable mention at RHPL 2026 (Research Highlights in Programming Languages)
+- Grand champion, Singapore India Hackathon: one of **12** winners out of **8,26,635** Smart India Hackathon participants (top **0.0015%**)
+- Winner, Smart India Hackathon 2025 (about **1,500** winners from **8,26,635** participants)
+- Mentee in ACM SIGPLAN-M (long-term mentoring for PL research)
 
   <div align="center">
 
