@@ -10,7 +10,7 @@
 * Compiler Research Intern at NTRO
 * Co-maintainer of [Moonshot](https://github.com/pointblank-club/moonshot), an MLIR backend for OCaml/OxCaml
 * Co-Maintainer of [OAAS](https://github.com/pointblank-club/oaas), an LLVM-based code obfuscator
-* Mentee at ACM SIGPLAN-M
+* ACM SIGPLAN-M mentee
 
 ## 🏆 Achievements
 
