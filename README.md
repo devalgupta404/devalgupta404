@@ -1,15 +1,23 @@
-## About Me
+## 🌟 About Me
 
-Compiler and systems developer working with LLVM, MLIR and OCaml.
+* 🛠️ I work on compilers and low-level systems, mostly LLVM, MLIR and OCaml
+* 🔐 I like building tools that make code harder to break, and finding where code breaks
+* 🎤 Will be presenting my work at **FOSDEM 2027** and **FUN OCaml 2027**
 
-- Co-maintainer of [Moonshot](https://github.com/pointblank-club/moonshot), an MLIR backend for OCaml/OxCaml
-- Maintainer of [OAAS](https://github.com/pointblank-club/oaas), an LLVM-based code obfuscator
-- Compiler research intern at NTRO, building an obfuscating C/C++ compiler on LLVM and MLIR
-- Will be presenting my work at FOSDEM 2027 and FUN OCaml 2027
-- Presented my work at IICT 2026; honourable mention at RHPL 2026 (Research Highlights in Programming Languages)
-- Grand champion, Singapore India Hackathon: one of **12** winners out of **8,26,635** Smart India Hackathon participants (top **0.0015%**)
-- Winner, Smart India Hackathon 2025 (about **1,500** winners from **8,26,635** participants)
-- Mentee in ACM SIGPLAN-M (long-term mentoring for PL research)
+## 💼 Experience
+
+* Software Engineer at Awesome Sleep
+* Compiler Research Intern at NTRO
+* Co-maintainer of [Moonshot](https://github.com/pointblank-club/moonshot), an MLIR backend for OCaml/OxCaml
+* Co-Maintainer of [OAAS](https://github.com/pointblank-club/oaas), an LLVM-based code obfuscator
+* Mentee at ACM SIGPLAN-M
+
+## 🏆 Achievements
+
+* Grand Winner, Singapore India Hackathon: one of **12** winners out of **8,26,635** participants (top **0.0015%**)
+* Winner, Smart India Hackathon 2025
+* Honourable mention at RHPL 2026 (Research Highlights in Programming Languages)
+* Presented my work at IICT 2026
 
   <div align="center">
 
