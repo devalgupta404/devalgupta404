@@ -1,8 +1,9 @@
 ## 🌟 About Me
 
-* 🛠️ I work on compilers and low-level systems, mostly LLVM, MLIR and OCaml
-* 🔐 I like building tools that make code harder to break, and finding where code breaks
-* 🎤 Will be presenting my work at **FOSDEM 2027** and **FUN OCaml 2027**
+* 🛠️ I work on low-level systems and language tooling, mostly LLVM and MLIR, in Rust, OCaml and Haskell
+* ⚙️ I like compilers a bit too much for my own good
+* 🔍 Happiest when I am three levels deeper than the bug actually required
+* 🎤 Will be presenting my work at FOSDEM 2027 and FUN OCaml 2027
 
 ## 💼 Experience
 
